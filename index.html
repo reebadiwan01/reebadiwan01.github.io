@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>body{margin:0}[hidden]{display:none!important}</style>
+<title>Reebanaaz Diwan portfolio</title>
+<meta name="claude:search" content="Portfolio of Reebanaaz Diwan, a Shopify developer. Shows skills, work experience, live store websites with category filters, projects, education, certifications and contact details.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* layout: hero with Liquid card, then a storefront-style collection of work, then resume sections split by stitched rules */
+:root{--bg:#f4f6f3;--card:#fff;--fg:#14241e;--mute:#52655d;--accent:#0c6a4a;--thread:#c4860f;--line:#d5ddd8;--code:#10261e;--codefg:#d9efe4;--codehi:#f2c14e;
+--d:"Bricolage Grotesque",Georgia,sans-serif;--b:Figtree,system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1613;--card:#15201c;--fg:#e8efea;--mute:#9db0a7;--accent:#5fd0a2;--thread:#e8ac3a;--line:#293a33;--code:#08110d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e1613;--card:#15201c;--fg:#e8efea;--mute:#9db0a7;--accent:#5fd0a2;--thread:#e8ac3a;--line:#293a33;--code:#08110d;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--fg);font:16px/1.6 var(--b);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1060px;margin:0 auto}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--thread);outline-offset:2px}
+nav{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between;padding-block:18px;font-weight:600}
+nav div{display:flex;flex-wrap:wrap;gap:18px}
+nav a{text-decoration:none;color:var(--fg)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center;padding-block:48px 56px}
+.hero>*{min-width:0}
+h1{font:800 clamp(2.5rem,7vw,4.6rem)/1 var(--d);margin:0 0 14px;letter-spacing:-.02em;text-wrap:balance}
+.role{font:600 1.35rem/1.3 var(--d);color:var(--accent);margin:0 0 12px}
+.hero p{max-width:56ch;color:var(--mute);margin:0 0 22px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{font:600 .95rem var(--b);border:1.5px solid var(--accent);border-radius:6px;padding:10px 18px;text-decoration:none;background:transparent;color:var(--accent);cursor:pointer}
+.btn.fill{background:var(--accent);color:var(--card)}
+pre{margin:0;background:var(--code);color:var(--codefg);font:13px/1.8 var(--m);padding:22px;border-radius:10px;overflow-x:auto}
+pre b{color:var(--codehi);font-weight:500}
+.stats{display:flex;flex-wrap:wrap;gap:14px 48px;padding-block:22px;border-block:2px dashed var(--thread);margin:0;list-style:none;padding-inline:0}
+.stats strong{display:block;font:800 2rem/1.1 var(--d)}
+.stats span{color:var(--mute);font-size:.9rem}
+section{padding-block:52px 8px}
+h2{font:800 clamp(1.7rem,4vw,2.3rem)/1.15 var(--d);margin:0 0 20px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.filters button{font:500 .9rem var(--b);background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:30px;padding:7px 15px;cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--fg);color:var(--bg);border-color:var(--fg)}
+ul.grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}
+.card a{display:flex;flex-direction:column;height:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;text-decoration:none;color:var(--fg);transition:border-color .2s,transform .2s}
+.card a:hover{border-color:var(--accent);transform:translateY(-3px)}
+.meta{display:flex;justify-content:space-between;gap:10px;font:.72rem var(--m);color:var(--mute)}
+h3{font:600 1.3rem/1.2 var(--d);margin:14px 0 8px}
+.card p{margin:0 0 14px;color:var(--mute);font-size:.93rem}
+.go{margin-top:auto;font:500 .8rem var(--m);color:var(--accent);overflow-wrap:anywhere}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px 40px}
+.two>*{min-width:0}
+.two h3{margin-top:0}
+ul.plain{padding-left:18px;margin:8px 0 0}
+.when{font:.8rem var(--m);color:var(--thread);margin:0}
+dl{margin:0;display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}
+dt{font-weight:600}
+dd{padding-left:14px;color:var(--mute)}
+.contact{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.contact li{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.contact span{overflow-wrap:anywhere;user-select:all}
+.contact button{font:500 .8rem var(--b);border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:6px;padding:4px 10px;cursor:pointer}
+footer{margin-top:56px;padding-block:24px;border-top:2px dashed var(--thread);color:var(--mute);font-size:.9rem}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-block:24px 36px}dl{grid-template-columns:1fr}dt{border:0;padding-bottom:0}dd{padding-left:0;padding-top:4px}}
+/* colour layer */
+:root{--bg:#fff8f2;--line:#f0ddd2;--accent:#b4235a;--thread:#e8590c;--code:#2b1240;--codefg:#f3e8ff;--codehi:#ffc857;--jewel:#7b3fc4;--fashion:#c2255c;--flower:#c2500a;--sport:#1565c0;--more:#087f6b;--hero:linear-gradient(120deg,#ffe3ec,#ffedd2 55%,#d9f6ee)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17111f;--card:#211a2c;--line:#3a2f4a;--accent:#ff7aa8;--thread:#ff9f5a;--code:#0f0918;--jewel:#c29bff;--fashion:#ff7aa8;--flower:#ffa45c;--sport:#72b6ff;--more:#52d6bd;--hero:linear-gradient(120deg,#3a1a35,#3a2418 55%,#12332f)}}
+:root[data-theme="dark"]{--bg:#17111f;--card:#211a2c;--line:#3a2f4a;--accent:#ff7aa8;--thread:#ff9f5a;--code:#0f0918;--jewel:#c29bff;--fashion:#ff7aa8;--flower:#ffa45c;--sport:#72b6ff;--more:#52d6bd;--hero:linear-gradient(120deg,#3a1a35,#3a2418 55%,#12332f)}
+nav>span{color:var(--accent);font-weight:800}
+.hero{background:var(--hero);border-radius:20px;padding-inline:36px;margin-bottom:28px}
+h1{color:var(--jewel)}
+.hero p,.hero .role{color:var(--fg)}
+pre{box-shadow:10px 10px 0 var(--thread)}
+.stats{border:0;padding-block:0;gap:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.stats li{--c:var(--fashion);padding:16px 20px;border-radius:12px;background:color-mix(in srgb,var(--c) 14%,var(--card))}
+.stats li:nth-child(2){--c:var(--sport)}.stats li:nth-child(3){--c:var(--more)}
+.stats strong{color:var(--c)}.stats span{color:var(--fg)}
+h2::after{content:"";display:block;width:72px;height:6px;border-radius:6px;margin-top:8px;background:linear-gradient(90deg,var(--fashion),var(--flower),var(--more))}
+[data-cat="jewel"],[data-f="jewel"]{--c:var(--jewel)}[data-cat="fashion"],[data-f="fashion"]{--c:var(--fashion)}[data-cat="flower"],[data-f="flower"]{--c:var(--flower)}[data-cat="sport"],[data-f="sport"]{--c:var(--sport)}[data-cat="more"],[data-f="more"]{--c:var(--more)}[data-f="all"]{--c:var(--accent)}
+.card a{background:color-mix(in srgb,var(--c) 9%,var(--card));border:1px solid color-mix(in srgb,var(--c) 35%,transparent);border-top:6px solid var(--c)}
+.card a:hover{border-color:var(--c)}
+.meta span:first-child,.go{color:var(--c);font-weight:500}
+.filters button{border:1.5px solid var(--c);color:var(--c)}
+.filters button[aria-pressed="true"]{background:var(--c);border-color:var(--c);color:var(--card)}
+.two>div{background:var(--card);border-radius:14px;padding:20px;border-left:5px solid var(--jewel)}
+.two>div:nth-child(2){border-color:var(--flower)}.two>div:nth-child(3){border-color:var(--more)}
+dt{color:var(--jewel)}
+#contact{background:var(--hero);border-radius:20px;padding:32px 24px;margin-top:52px}
+@media (max-width:760px){.hero{padding-inline:20px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><span>Reebanaaz Diwan</span><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+<div><h1>Reebanaaz Diwan</h1><p class="role">Shopify Developer and Front-end Developer</p>
+<p>B.Tech Computer Science and Engineering graduate with 1.5+ years of Shopify experience. I build and customise online stores with Liquid, HTML, CSS and JavaScript, fix theme issues, and make pages load faster.</p>
+<div class="btns"><a class="btn fill" href="#work">See my work</a><a class="btn" href="#contact">Contact me</a></div></div>
+<pre aria-label="Liquid code sample introducing Reebanaaz"><b>{% assign</b> developer = 'Reebanaaz' <b>%}</b>
+
+<b>{% for</b> store <b>in</b> collections.my_work <b>%}</b>
+  {{ store.design }}
+  {{ store.custom_sections }}
+  {{ store.speed | optimize }}
+<b>{% endfor %}</b></pre>
+</header>
+<ul class="stats"><li><strong>30+</strong><span>websites designed and delivered</span></li><li><strong>1.5+ yrs</strong><span>Shopify development</span></li><li><strong>8.5</strong><span>B.Tech CGPA</span></li></ul>
+<section id="work"><h2>Websites I have worked on</h2>
+<div class="filters" role="group" aria-label="Filter websites">
+<button data-f="all" aria-pressed="true">All (14)</button><button data-f="fashion" aria-pressed="false">Fashion and lifestyle</button><button data-f="jewel" aria-pressed="false">Jewellery</button><button data-f="flower" aria-pressed="false">Flowers</button><button data-f="sport" aria-pressed="false">Sports and e-bikes</button><button data-f="more" aria-pressed="false">Beauty and themes</button></div>
+<ul class="grid">
+<li class="card" data-cat="jewel"><a href="https://worldofkaari.com/en" target="_blank" rel="noopener">
+<span class="meta"><span>Jewellery</span><span>France / India</span></span><h3>Kaari</h3><p>Recycled silver and 18K gold jewellery with natural gemstones, designed in Paris and handcrafted in Jaipur. English and French storefront.</p><span class="go">worldofkaari.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="jewel"><a href="https://silverconnection.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Jewellery</span><span>USA</span></span><h3>The Silver Connection</h3><p>A large sterling silver catalogue covering rings, chains, anklets, charms, gemstone pieces and gift collections.</p><span class="go">silverconnection.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="jewel"><a href="https://www.lilaclare.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Jewellery</span><span>Tucson, USA</span></span><h3>Lila Clare</h3><p>Handmade nature-inspired jewellery in silver and gold, with botanical collections and customer reviews.</p><span class="go">lilaclare.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="fashion"><a href="https://dylfashions.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Fashion</span><span>Canada</span></span><h3>DYL Fashions</h3><p>Pre-loved designer and vintage women&#x27;s fashion whose proceeds support local women.</p><span class="go">dylfashions.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="fashion"><a href="https://mosekae.co.uk/" target="_blank" rel="noopener">
+<span class="meta"><span>Fashion</span><span>United Kingdom</span></span><h3>Mosekae</h3><p>Men&#x27;s and women&#x27;s clothing store with seasonal sales, price-based browsing and order tracking.</p><span class="go">mosekae.co.uk <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="fashion"><a href="https://tsclubhouse.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Golf apparel</span><span>New York, USA</span></span><h3>T&#x27;s Clubhouse</h3><p>Coordinated golf outfits sold as complete kits or single pieces, with localised currencies.</p><span class="go">tsclubhouse.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="fashion"><a href="https://svpluxury.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Lifestyle</span><span>Global</span></span><h3>SVP Luxury</h3><p>Healing crystal sets, handbags, accessories and home items, sold across many countries.</p><span class="go">svpluxury.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="fashion"><a href="https://thewhitecollarproject.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Streetwear</span><span>United Kingdom</span></span><h3>The White Collar Project</h3><p>Streetwear drops, limited-edition art prints and music content rooted in vinyl culture.</p><span class="go">thewhitecollarproject.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="flower"><a href="https://ampmflorist.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Florist</span><span>California, USA</span></span><h3>AMPM Florist</h3><p>Occasion bouquets with same-day delivery, and delivery date and fee shown by ZIP code.</p><span class="go">ampmflorist.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="flower"><a href="https://shipmeflowers.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Wholesale flowers</span><span>USA</span></span><h3>ShipMeFlowers</h3><p>Wholesale ordering for independent flower shops, with a weekly price sheet and a box capacity meter.</p><span class="go">shipmeflowers.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="sport"><a href="https://www.sandersonlacrosse.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Sports gear</span><span>Ontario, Canada</span></span><h3>Sanderson Lacrosse</h3><p>Lacrosse equipment store with a deep catalogue, custom stringing and local pickup.</p><span class="go">sandersonlacrosse.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="sport"><a href="https://elynnorge.com/" target="_blank" rel="noopener">
+<span class="meta"><span>E-bike kits</span><span>Norway</span></span><h3>eLyn Norge</h3><p>Electric bike conversion kits and batteries, with a Norwegian storefront and compatibility checklist.</p><span class="go">elynnorge.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="more"><a href="https://www.wulihaircare.com/" target="_blank" rel="noopener">
+<span class="meta"><span>Hair care</span><span>Online store</span></span><h3>Wuli Hair Care</h3><p>Storefront for a hair care brand.</p><span class="go">wulihaircare.com <b aria-hidden="true">↗</b></span></a></li>
+<li class="card" data-cat="more"><a href="https://www.frescosolutions.net/" target="_blank" rel="noopener">
+<span class="meta"><span>Themes and services</span><span>Online</span></span><h3>Fresco Solutions</h3><p>Shopify themes and web development services, with features such as mega menus, swatches and quantity breaks.</p><span class="go">frescosolutions.net <b aria-hidden="true">↗</b></span></a></li>
+</ul></section>
+<section id="experience"><h2>Experience</h2><div class="two">
+<div><p class="when">May 2025 – Nov 2026</p><h3>Front-end Developer (Shopify), VowelWeb</h3><ul class="plain"><li>Designed, built and delivered 30+ websites, mainly Shopify stores, from requirements to launch.</li><li>Customised themes, sections and templates for all screen sizes.</li><li>Debugged theme issues and shipped client-requested features.</li><li>Improved page speed and site performance.</li></ul></div>
+<div><p class="when">Sept 2024 – Dec 2024</p><h3>Web Developer Intern, Unified Mentor</h3><ul class="plain"><li>Built responsive interfaces with JavaScript.</li><li>Built and launched a personal portfolio website with 3+ projects.</li></ul></div></div></section>
+<section><h2>Projects</h2><div class="two">
+<div><h3>Food Connect</h3><p>A food donation website connecting surplus food providers with Ashraya Balgruha, an orphanage in Bhandara District. I worked as front-end developer and UI designer.</p></div>
+<div><h3>RenewIT India</h3><p>A Smart India Hackathon platform for finding the nearest e-waste recycling centre. I contributed as front-end developer.</p></div></div></section>
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Shopify</dt><dd>Theme development and customisation, Liquid, custom sections and templates, app configuration</dd>
+<dt>Web</dt><dd>HTML5, CSS3, Bootstrap, responsive design</dd>
+<dt>Programming</dt><dd>JavaScript, Python, C, C++</dd>
+<dt>Databases</dt><dd>SQL, DBMS</dd>
+<dt>Tools</dt><dd>Git, GitHub, VS Code, Figma, Canva, MS Office</dd>
+<dt>Core practices</dt><dd>OOP, operating systems, computer networks, SDLC, debugging, code documentation</dd></dl></section>
+<section><h2>Education and certifications</h2><div class="two">
+<div><h3>Education</h3><p><b>B.Tech, Computer Science and Engineering</b><br>Anjuman College of Engineering and Technology, 2025. CGPA 8.5</p><p><b>HSSC</b>, VMV College, Nagpur, 2021. 88.17%</p><p><b>SSC</b>, JN Tata Parsi Girls High School, Nagpur, 2019. 83.00%</p></div>
+<div><h3>Certifications</h3><ul class="plain"><li>McKinsey Forward Learning Program</li><li>ExcelR: Fundamentals of Full Stack Development (2024)</li><li>Great Learning: Basics of SQL (2024)</li><li>LetsUpgrade: Python Bootcamp (2024)</li><li>TCS iON Career Edge: Young Professional (2023)</li><li>Disha Computer Institute: C, C++ (2022)</li><li>Life Smith India: The Corporate Connect (2022)</li></ul></div>
+<div><h3>Achievements and interests</h3><ul class="plain"><li>Top 20 university rank holder in B.Tech for multiple semesters</li><li>Organised and managed college events</li><li>Embroidery, calligraphy and sketching</li></ul></div></div></section>
+<section id="contact"><h2>Let's work together</h2><ul class="contact">
+<li><b>Email</b><span id="em">diwanreeba@gmail.com</span><button data-c="em">Copy</button></li>
+<li><b>Phone</b><span id="ph">+91 73785 84038</span><button data-c="ph">Copy</button></li>
+<li><b>LinkedIn</b><a href="https://www.linkedin.com/in/reeba-diwan-58435b252/" target="_blank" rel="noopener">reeba-diwan</a></li>
+<li><b>GitHub</b><a href="https://github.com/reebadiwan01" target="_blank" rel="noopener">reebadiwan01</a></li></ul></section>
+<footer>Reebanaaz Diwan, Shopify Developer, Nagpur</footer>
+</div>
+<script>
+const fs=[...document.querySelectorAll('.filters button')];
+fs.forEach(b=>b.onclick=()=>{fs.forEach(x=>x.setAttribute('aria-pressed',x===b));document.querySelectorAll('.card').forEach(c=>c.hidden=b.dataset.f!=='all'&&c.dataset.cat!==b.dataset.f)});
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{const el=document.getElementById(b.dataset.c);
+const sel=()=>{getSelection().selectAllChildren(el);b.textContent='Selected'};
+try{navigator.clipboard.writeText(el.textContent).then(()=>b.textContent='Copied',sel)}catch(e){sel()}});
+</script>
+
+</body>
+</html>
